@@ -1,4 +1,4 @@
-# [Platform name]
+# Mentora
 
 A training platform for teachers: trainers run trainings in cohorts, participants study, attend live sessions, hand in tasks and earn certificates.
 
