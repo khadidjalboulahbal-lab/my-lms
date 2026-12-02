@@ -35,7 +35,17 @@ Next.js (App Router, TypeScript), Tailwind CSS, Supabase (auth, Postgres, storag
 - `src/i18n/messages.ts` — every piece of interface text, in English, French and Arabic
 - `src/lib/supabase/` — the connection to Supabase (browser, server and session refresh)
 - `src/proxy.ts` — runs before each page to keep the login session fresh (Next.js 16 calls this "proxy"; it used to be "middleware")
+- `supabase/migrations/` — the database setup scripts, run by hand in Supabase's SQL Editor, in number order. Never edit one that has already been run; add a new numbered file instead.
 - `docs/` — Klasio screenshots and notes, for reference only
+
+## Database rules (already built in 0001)
+- Wording: course content is **lessons**; meetings are **live sessions**; groups are **cohorts**.
+- Quiz marking happens in the database (`start_quiz`, `answer_question`, `finish_quiz`, `review_answer`). Participants never read `answer_keys`.
+- Points and badges are only given by the database. Values live in `xp_value()`: lesson 10, task passed 30, live session 20 (late 10), streak bonus 5 every 3 right answers, speed bonus up to half a question's points.
+- A quiz retry earns only the points above your best total for that quiz.
+- Written and voice answers wait for the trainer (`review_answer`).
+- Leaderboard: `cohort_leaderboard()`. An empty `display_name` means the person hid their name — show "Participant <member_no>".
+- File paths: `lesson-files/<training id>/…`, `submissions/<cohort id>/<user id>/…`, `recordings/<cohort id>/<user id>/…`.
 
 ## Rules
 - Never put secret keys in code; use environment variables.
