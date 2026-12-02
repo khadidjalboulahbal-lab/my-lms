@@ -1,4 +1,4 @@
-# [Platform name]
+# Mentora
 
 ## Who I am
 I'm a teacher and teacher trainer, not a programmer. Explain every step in plain English, tell me exactly what to click, and keep each change small.

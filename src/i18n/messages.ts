@@ -19,7 +19,7 @@ export const direction: Record<Language, "ltr" | "rtl"> = {
 };
 
 const en = {
-  siteName: "[Platform name]",
+  siteName: "Mentora",
   tagline: "Professional training for teachers, by teachers.",
   homeIntro:
     "Join a training, attend live sessions, hand in your tasks and earn a certificate.",
@@ -38,7 +38,7 @@ const en = {
 export type Messages = typeof en;
 
 const fr: Messages = {
-  siteName: "[Nom de la plateforme]",
+  siteName: "Mentora",
   tagline: "Des formations professionnelles pour les enseignants, par des enseignants.",
   homeIntro:
     "Rejoignez une formation, assistez aux séances en direct, rendez vos travaux et obtenez un certificat.",
@@ -55,7 +55,7 @@ const fr: Messages = {
 };
 
 const ar: Messages = {
-  siteName: "[اسم المنصة]",
+  siteName: "Mentora",
   tagline: "تكوين مهني للأساتذة، يقدّمه أساتذة.",
   homeIntro:
     "انضمّ إلى تكوين، واحضر الحصص المباشرة، وسلّم أعمالك، واحصل على شهادة.",
