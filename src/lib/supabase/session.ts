@@ -6,7 +6,7 @@ import { isSupabaseConfigured, supabaseKey, supabaseUrl } from "./config";
 
 // Pages that need a login. (The pages check again themselves, and the database
 // has its own rules; this just turns visitors away early.)
-const PRIVATE_PATHS = ["/dashboard", "/admin", "/reset-password"];
+const PRIVATE_PATHS = ["/dashboard", "/admin", "/trainings", "/reset-password"];
 
 export async function updateSession(request: NextRequest) {
   let response = NextResponse.next({ request });

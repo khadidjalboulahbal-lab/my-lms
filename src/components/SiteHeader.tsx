@@ -26,6 +26,11 @@ export function SiteHeader({
               <Link href="/dashboard" className={link}>
                 {t.navDashboard}
               </Link>
+              {(profile.role === "trainer" || profile.role === "admin") && (
+                <Link href="/trainings" className={link}>
+                  {t.navTrainings}
+                </Link>
+              )}
               {profile.role === "admin" && (
                 <Link href="/admin" className={link}>
                   {t.navAdmin}

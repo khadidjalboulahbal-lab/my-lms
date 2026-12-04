@@ -21,7 +21,14 @@ export default async function DashboardPage() {
       </p>
       <div className="mt-8 rounded-xl border border-slate-200 bg-white p-6 text-slate-700">
         {profile.role === "participant" && <p>{t.dashboardParticipantText}</p>}
-        {profile.role === "trainer" && <p>{t.dashboardTrainerText}</p>}
+        {profile.role === "trainer" && (
+          <p>
+            {t.dashboardTrainerText}{" "}
+            <Link href="/trainings" className="font-medium text-teal-800 underline">
+              {t.navTrainings}
+            </Link>
+          </p>
+        )}
         {profile.role === "admin" && (
           <p>
             {t.dashboardAdminText}{" "}

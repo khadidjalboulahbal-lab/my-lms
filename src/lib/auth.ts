@@ -43,3 +43,10 @@ export async function requireAdmin(): Promise<Profile> {
   if (profile.role !== "admin") redirect("/dashboard");
   return profile;
 }
+
+// For trainer pages: trainers and the admin.
+export async function requireTrainer(): Promise<Profile> {
+  const profile = await requireProfile();
+  if (profile.role !== "trainer" && profile.role !== "admin") redirect("/dashboard");
+  return profile;
+}
